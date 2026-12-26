@@ -1,0 +1,18 @@
+{
+  "attempts": 34595,
+  "fetchedAt": "2026-12-26T22:05:40+00:00",
+  "format": 1,
+  "missing": 0,
+  "packages": 35764,
+  "parser": 5,
+  "pending": 22,
+  "queue": {
+    "cycleDays": 12.0,
+    "packages": 26457,
+    "positions": 25897,
+    "updatedAt": "2026-12-26T22:03:49+00:00"
+  },
+  "read": 39,
+  "requests": 41,
+  "stateAt": "2026-12-26T21:44:10+00:00"
+}
